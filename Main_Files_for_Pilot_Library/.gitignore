@@ -1,0 +1,19 @@
+# mac
+.DS_Store
+
+# python cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# big binaries/models (we don't want these in this repo)
+*.pkl
+*.ckpt
+*.pt
+*.bin
+*.h5
+*.tar*
+*.zip
+
+# logs & temp
+logs/
